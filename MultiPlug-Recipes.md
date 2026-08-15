@@ -2,7 +2,7 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 
 * [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
 
-## Quentin (Single Lane)
+## Felix
 * [AllRecipes.json](https://www.the-hermes-standard-companion.info/recipes/felix/AllRecipes.json)
 * [MultiPlug.Ext.Hermes.json](https://www.the-hermes-standard-companion.info/recipes/felix/MultiPlug.Ext.Hermes.json)
 * [MultiPlug.Ext.Hermes.Config.json](https://www.the-hermes-standard-companion.info/recipes/felix/MultiPlug.Ext.Hermes.Config.json)
