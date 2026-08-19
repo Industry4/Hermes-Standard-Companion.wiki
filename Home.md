@@ -8,7 +8,7 @@ Product details can be found at [the-hermes-standard-companion.info](https://www
 
 ## Example Software Integration
 
-**This product requires software integration to a PLC or Third Party system.**
+**This product requires software integration to a PLC or third party system.**
 
 We use the [REST API](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki/REST-API) to update Inbound (from the Machine) SMEMA states and Raw Network sockets to send Outbound (to the machine) SMEMA states changes using bespoke and unique messages defined by the User. We can also use the REST API to update Board Record Data and to get the initial SMEMA states on software start-up/initialisation.
 
