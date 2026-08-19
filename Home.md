@@ -11,9 +11,7 @@ The software that runs on the Hermes Standard Companion has **[it's own Wiki pag
 * [List of Completed in 1.0.33](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/26?closed=1)
 
 ## Power Supply
-* USB-C 5V 3A
-* [Mains Input](https://www.4ir.uk/products/smema-adaptor-family-usb-c-power-supply/)
-* [PoE Power Supply](https://www.4ir.uk/products/smema-adaptor-family-poe-power-supply/) - Requires a PoE (Power over Ethernet) Switch
+* USB-C 5.1V 5A PD (Power Delivery)
 
 ## MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
