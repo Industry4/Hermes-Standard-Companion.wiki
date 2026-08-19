@@ -4,6 +4,14 @@ Product details can be found at [the-hermes-standard-companion.info](https://www
   <img src="https://github.com/user-attachments/assets/f15f64b9-405f-4fb2-95e5-db74defaf849" />
 </p>
 
+## Example Software Integration
+
+We use the [REST API](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki/REST-API) to update Inbound (from the Machine) SMEMA states and Raw Network sockets to send Outbound (to the machine) SMEMA states changes using bespoke and unique messages defined by the User. We can also use the REST API to update Board Record Data and to get the initial SMEMA states on software start-up/initialisation.
+
+<img width="752" height="316" alt="583349794-2b525433-b537-4032-b515-a43bbb9cc137" src="https://github.com/user-attachments/assets/265a4bf9-fb79-4886-ba71-79413af0ac8f" />
+
+
+
 ## Software Wiki
 The software that runs on the Hermes Standard Companion has **[it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)** and software related tutorials will be populated there.
 
