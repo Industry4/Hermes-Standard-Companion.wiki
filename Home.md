@@ -1,4 +1,4 @@
-**A Raspberry Pi 5 preloaded with Multiplug and MultiPlug.Ext.Hermes software for use to integrate with OEM Machines or Machines running a PLC (Programmable Logic Controller).**
+**A Raspberry Pi 5 preloaded with Multiplug and MultiPlug.Ext.Hermes software for use to integrate with OEM SMT Machines or Machines running a PLC (Programmable Logic Controller).**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f15f64b9-405f-4fb2-95e5-db74defaf849" />
