@@ -26,6 +26,9 @@ The software that runs on the Hermes Standard Companion has **[it's own Wiki pag
 
 ## Power Supply
 * USB-C 5.1V 5A PD (Power Delivery)
+* [UK - MPN SC1154](https://www.digikey.com/en/products/detail/raspberry-pi/SC1154/21658268) 
+* [EU - MPN SC1408](https://www.digikey.com/en/products/detail/raspberry-pi/SC1408/21658273)
+* [USA - MPN SC1158](https://www.digikey.com/en/products/detail/raspberry-pi/SC1158/21658259)
 
 ## MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
