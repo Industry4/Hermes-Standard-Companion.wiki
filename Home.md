@@ -7,6 +7,39 @@ Product details can be found at [the-hermes-standard-companion.info](https://www
 ## Software Wiki
 The software that runs on the Hermes Standard Companion has **[it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)** and software related tutorials will be populated there.
 
-(https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
 * [List of Completed in 1.0.33](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/26?closed=1)
+
+## Power Supply
+* USB-C 5V 3A
+* [Mains Input](https://www.4ir.uk/products/smema-adaptor-family-usb-c-power-supply/)
+* [PoE Power Supply](https://www.4ir.uk/products/smema-adaptor-family-poe-power-supply/) - Requires a PoE (Power over Ethernet) Switch
+
+## MultiPlug.Ext.Hermes Software Extension
+The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
+### Setup & Tutorials
+* [MultiPlug.Ext.Hermes Wiki](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug.Ext.Hermes Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
+### Software Licensing
+* [4IR.UK Licensing Portal](https://www.4ir.uk/support/licensing/hermes/)
+1. You will need the **License key**, which can be found as the UUID on the page `/extensions/multiplug.ext.raspi.config/hat/`
+2. and the **Device ID** which can be found on the page `/extensions/multiplug.ext.hermes/about/` or just click the link 'Get a License via a software reseller' on that page.
+
+## MultiPlug Edge Computing Platform
+The Adaptor's platform software is [MultiPlug](https://www.multiplug.app/) and it has it's own Support pages:
+### Setup & Tutorials
+* [MultiPlug Wiki](https://github.com/British-Systems/MultiPlug/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug Issues](https://github.com/British-Systems/MultiPlug/issues)
+
+## Recipes
+Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
+
+* [Quick start Recipes](MultiPlug-Recipes)
+* [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
+
+### More Support
+We are always happy to support your installation and provide ongoing support. Do you have a software improvement suggestion? You can contact us on the following email:
+
+![image](https://github.com/user-attachments/assets/b5738c8c-0570-40e7-ac09-0794ee52a54d)
