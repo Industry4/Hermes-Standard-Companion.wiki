@@ -10,6 +10,8 @@ We use the [REST API](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki/RES
 
 <img width="752" height="316" alt="583349794-2b525433-b537-4032-b515-a43bbb9cc137" src="https://github.com/user-attachments/assets/265a4bf9-fb79-4886-ba71-79413af0ac8f" />
 
+For more information see [this page](https://github.com/Industry4/SMEMA-Hermes-Adaptor/issues/9)
+
 
 
 ## Software Wiki
