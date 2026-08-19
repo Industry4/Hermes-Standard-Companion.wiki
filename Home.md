@@ -1,10 +1,14 @@
-Product details can be found at [the-hermes-standard-companion.info](https://www.the-hermes-standard-companion.info/). 
+**A Raspberry Pi 5 preloaded with Multiplug and MultiPlug.Ext.Hermes software for use to integrate with OEM Machines or Machines running a PLC (Programmable Logic Controller).**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f15f64b9-405f-4fb2-95e5-db74defaf849" />
 </p>
 
+Product details can be found at [the-hermes-standard-companion.info](https://www.the-hermes-standard-companion.info/). Buy from a product [Distributor](https://www.4ir.uk/products/distributors/).
+
 ## Example Software Integration
+
+**This product requires software integration to a PLC or Third Party system.**
 
 We use the [REST API](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki/REST-API) to update Inbound (from the Machine) SMEMA states and Raw Network sockets to send Outbound (to the machine) SMEMA states changes using bespoke and unique messages defined by the User. We can also use the REST API to update Board Record Data and to get the initial SMEMA states on software start-up/initialisation.
 
