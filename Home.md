@@ -1,7 +1,7 @@
 **A Raspberry Pi 5 preloaded with Multiplug and MultiPlug.Ext.Hermes software for use to integrate with OEM SMT Machines or Machines running a PLC (Programmable Logic Controller).**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f15f64b9-405f-4fb2-95e5-db74defaf849" />
+  <img src="https://github.com/user-attachments/assets/8a5a7e35-d077-4f3f-adab-ce8221a3e01c" />
 </p>
 
 Product details can be found at [the-hermes-standard-companion.info](https://www.the-hermes-standard-companion.info/). Buy from a product [Distributor](https://www.4ir.uk/products/distributors/).
