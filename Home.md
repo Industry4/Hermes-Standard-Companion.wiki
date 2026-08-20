@@ -22,7 +22,7 @@ For more information see [this page](https://github.com/Industry4/SMEMA-Hermes-A
 The software that runs on the Hermes Standard Companion has **[it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)** and software related tutorials will be populated there.
 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
-* [List of Completed in Versions](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestones?state=closed)
+* [List of **Completed** Software Enhancements and Issues in previous versions](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestones?state=closed)
 
 ## Power Supply
 * USB-C 5.1V 5A PD (Power Delivery)
